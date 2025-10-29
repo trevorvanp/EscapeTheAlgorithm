@@ -1,0 +1,30 @@
+[Libraries to ignore]
+Library/
+Temp/
+Obj/
+Build/
+Builds/
+Logs/
+MemoryCaptures/
+UserSettings/
+
+[OS files]
+.DS_Store
+*.swp
+*.tmp
+
+[IDE files]
+*.csproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+
+[Visual Studio Code]
+.vscode/
+
+[Unity]
+*.unitypackage
